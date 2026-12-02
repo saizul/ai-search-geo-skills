@@ -1,0 +1,33 @@
+{
+  "name": "ai-search-geo-skills",
+  "description": "Agent Skills for AI search visibility (GEO/AIO): llms.txt linting, answer-ready content scoring and AI crawler access checks.",
+  "owner": {
+    "name": "Saizul Amin",
+    "url": "https://github.com/saizul"
+  },
+  "plugins": [
+    {
+      "name": "ai-search-geo-skills",
+      "source": "./",
+      "description": "Agent Skills for generative engine optimisation with tested, offline Python scripts: lint llms.txt, score how quotable a page is for AI answers, and see which AI crawlers robots.txt allows. Works with Claude Code, Codex CLI and any Agent Skills compatible agent.",
+      "category": "marketing",
+      "tags": [
+        "agent-skills",
+        "claude-code",
+        "codex",
+        "geo",
+        "generative-engine-optimization",
+        "ai-search",
+        "llms-txt",
+        "robots-txt",
+        "seo",
+        "skills"
+      ],
+      "skills": [
+        "./skills/llms-txt-lint",
+        "./skills/answer-ready-check",
+        "./skills/ai-crawler-access"
+      ]
+    }
+  ]
+}
